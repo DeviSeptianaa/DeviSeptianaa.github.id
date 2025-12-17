@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FARMLINK - Pesona Hasil Bumi</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <nav>
+            <div class="logo">
+                <i class="fas fa-leaf"></i> FARMLINK <span>STORE</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#about">Tentang Kami</a></li>
+                <li><a href="#products">Produk</a></li>
+                <li><a href="#contact">Kontak</a></li>
+            </ul>
+            <div class="cart-icon">
+                <i class="fas fa-shopping-bag"></i>
+                <span class="cart-count">0</span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Segar Dari Petani<br>Untuk Anda</h1>
+            <p>Menghubungkan langsung hasil bumi berkualitas dari petani lokal Banyumas ke meja makan Anda.</p>
+            <a href="#products" class="btn">Belanja Sekarang</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="section-container">
+            <h2 class="section-title">Tentang Farmlink</h2>
+            <p style="max-width: 700px; margin: 0 auto; color: #555;">
+                Berlokasi di Jl Kemutug Kidul, Kecamatan Baturraden, Kabupaten Banyumas, FARMLINK hadir untuk memberikan
+                akses mudah terhadap produk pertanian berkualitas tinggi dengan harga yang adil. Kami bekerja sama
+                langsung dengan petani lokal untuk menjamin kesegaran dan kesejahteraan bersama.
+            </p>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <div class="section-container">
+            <div style="text-align: center;">
+                <h2 class="section-title">Produk Pilihan</h2>
+                <p>Kualitas terbaik harga bersahabat</p>
+            </div>
+
+            <div class="products-grid">
+                <!-- Products render here via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>FARMLINK</h3>
+                <p>Jl Kemutug Kidul, Kec. Baturraden,<br>Kab. Banyumas, Jawa Tengah</p>
+            </div>
+            <div class="footer-section">
+                <h3>Hubungi Kami</h3>
+                <p><i class="fab fa-whatsapp"></i> 0857-2730-0137</p>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/share/1GWQcMasr8/" target="_blank" style="color:white;"
+                        title="Facebook"><i class="fab fa-facebook"></i></a>
+                    <a href="https://www.instagram.com/farmlinkkk?igsh=NnRyY3FzaXV6OHpi" target="_blank" style="color:white;"
+                        title="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.tiktok.com/@searsssssss?_r=1&_t=ZS-92IVXHWmE2q" target="_blank" style="color:white;"
+                        title="TikTok"><i class="fab fa-tiktok"></i></a>
+                    <a href="https://youtube.com/@deviseptiana-v3m?si=ERZnWL8nKUOwnDTI" target="_blank" style="color:white;"
+                        title="YouTube"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Jam Operasional</h3>
+                <p>Senin - Minggu<br>07:00 - 20:00 WIB</p>
+            </div>
+        </div>
+        <div
+            style="text-align: center; margin-top: 2rem; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 1rem;">
+            <p>&copy; 2024 FARMLINK Store. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Cart Modal -->
+    <div class="backdrop"></div>
+    <div class="cart-modal">
+        <div class="cart-header">
+            <h3>Keranjang Belanja</h3>
+            <div class="close-cart"><i class="fas fa-times"></i></div>
+        </div>
+        <div class="cart-items">
+            <!-- Items go here -->
+            <p style="text-align: center; color: #999; margin-top: 2rem;">Keranjang masih kosong</p>
+        </div>
+        <div class="cart-footer">
+            <div class="total">
+                <span>Total:</span>
+                <span id="cart-total">Rp 0</span>
+            </div>
+            <button class="checkout-btn">
+                <i class="fab fa-whatsapp"></i> Pesan via WhatsApp
+            </button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
